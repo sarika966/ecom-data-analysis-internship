@@ -1,0 +1,51 @@
+customer_id,first_name,last_name,email,city,join_date
+1,Mia,Smith,mia.smith1@example.com,Phoenix,2022-05-17
+2,Sophia,Jones,sophia.jones2@example.com,Los Angeles,2024-10-17
+3,Evelyn,Williams,evelyn.williams3@example.com,San Jose,2023-05-15
+4,Noah,Smith,noah.smith4@example.com,Los Angeles,2022-03-24
+5,Sophia,Taylor,sophia.taylor5@example.com,San Jose,2021-02-24
+6,Evelyn,Miller,evelyn.miller6@example.com,Dallas,2023-05-10
+7,Sophia,Anderson,sophia.anderson7@example.com,San Jose,2022-07-24
+8,Ava,Garcia,ava.garcia8@example.com,San Antonio,2022-11-28
+9,Logan,Jones,logan.jones9@example.com,Houston,2022-11-21
+10,Mia,Williams,mia.williams10@example.com,San Antonio,2021-07-18
+11,Charlotte,Lopez,charlotte.lopez11@example.com,San Jose,2022-06-26
+12,Noah,Anderson,noah.anderson12@example.com,Dallas,2021-09-13
+13,Elijah,Williams,elijah.williams13@example.com,Dallas,2022-08-24
+14,Abigail,Lopez,abigail.lopez14@example.com,San Jose,2022-01-29
+15,Liam,Johnson,liam.johnson15@example.com,Houston,2022-08-16
+16,Liam,Davis,liam.davis16@example.com,Los Angeles,2023-02-18
+17,Logan,Anderson,logan.anderson17@example.com,Philadelphia,2021-11-30
+18,Charlotte,Lopez,charlotte.lopez18@example.com,Houston,2024-10-04
+19,Logan,Williams,logan.williams19@example.com,San Jose,2024-07-24
+20,Olivia,Moore,olivia.moore20@example.com,Houston,2021-12-01
+21,James,Gonzalez,james.gonzalez21@example.com,Phoenix,2024-08-03
+22,Evelyn,Davis,evelyn.davis22@example.com,Philadelphia,2021-04-25
+23,Sophia,Johnson,sophia.johnson23@example.com,Philadelphia,2023-04-02
+24,Logan,Williams,logan.williams24@example.com,Houston,2024-03-07
+25,Lucas,Miller,lucas.miller25@example.com,San Diego,2023-03-22
+26,James,Jones,james.jones26@example.com,Phoenix,2021-10-13
+27,Sophia,Moore,sophia.moore27@example.com,Dallas,2022-06-23
+28,Alexander,Wilson,alexander.wilson28@example.com,San Jose,2023-03-29
+29,Charlotte,Davis,charlotte.davis29@example.com,Chicago,2023-11-10
+30,Harper,Williams,harper.williams30@example.com,New York,2021-08-13
+31,Ethan,Garcia,ethan.garcia31@example.com,San Antonio,2024-05-06
+32,Liam,Gonzalez,liam.gonzalez32@example.com,San Antonio,2024-05-05
+33,James,Taylor,james.taylor33@example.com,Phoenix,2024-02-08
+34,Ava,Brown,ava.brown34@example.com,Dallas,2022-07-01
+35,Lucas,Brown,lucas.brown35@example.com,Phoenix,2023-06-10
+36,Olivia,Anderson,olivia.anderson36@example.com,New York,2022-06-24
+37,Benjamin,Garcia,benjamin.garcia37@example.com,Dallas,2021-08-06
+38,Isabella,Taylor,isabella.taylor38@example.com,San Jose,2022-02-12
+39,Ethan,Lopez,ethan.lopez39@example.com,Chicago,2024-01-10
+40,Benjamin,Smith,benjamin.smith40@example.com,San Jose,2022-10-26
+41,Harper,Smith,harper.smith41@example.com,Los Angeles,2023-01-14
+42,Isabella,Davis,isabella.davis42@example.com,New York,2022-05-09
+43,Alexander,Williams,alexander.williams43@example.com,Los Angeles,2023-09-23
+44,Liam,Moore,liam.moore44@example.com,Chicago,2021-09-20
+45,Harper,Moore,harper.moore45@example.com,Chicago,2022-06-27
+46,Benjamin,Martin,benjamin.martin46@example.com,San Antonio,2022-03-10
+47,Evelyn,Miller,evelyn.miller47@example.com,Phoenix,2023-03-29
+48,Charlotte,Anderson,charlotte.anderson48@example.com,Dallas,2023-07-14
+49,Mia,Davis,mia.davis49@example.com,Houston,2021-05-12
+50,Lucas,Smith,lucas.smith50@example.com,San Jose,2024-02-09
